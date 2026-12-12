@@ -76,7 +76,7 @@ Done when every paragraph is spine or matches a line in the evidence notes.
 
 ## 7. Verify
 
-Run `npm run sync:authors`, `npm run validate` and `npm run build`; preview with `draft: false` and look at the rendered page: cover, each gallery, diagram, code block and build block.
+Run `npm run sync:authors`, `npm run validate` and `npm run build`; preview with `draft: false` and look at the rendered page itself, scrolled to each block: cover, each gallery, diagram, code block and build block. A block can be present and still unreadable.
 
 Done when validation reports no errors and you have seen every block render.
 
