@@ -2,7 +2,7 @@
 title: "Working with AI: the shared rules, skills and tools behind Heritage"
 date: 2026-12-12
 discipline: production
-authors: [author-1225896471812112426]
+authors: [author-1225896471812112426, author-1192433182113538100]
 summary: "A living entry about how Heritage gets made rather than how it plays: the rulebook people and AI agents both follow, the checklists an agent runs before it touches Perforce, and the path from a submit to a playable build. We add to it as the toolset grows."
 tags: [AI Tools, Workflow, Perforce]
 draft: false
