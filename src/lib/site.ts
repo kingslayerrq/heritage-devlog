@@ -15,10 +15,14 @@ export const url = (path: string) => (/^https?:\/\//.test(path) ? path : base + 
 export type Post = CollectionEntry<'posts'>;
 export type Author = CollectionEntry<'authors'>;
 
-/** Public, non-draft posts, newest first. Private entries stay in the repository but are never rendered or listed. */
+/**
+ * Public, non-draft posts, newest first. Private entries stay in the repository but are never rendered or listed.
+ * Entries that share a date are ordered by filename, A to Z from older to newer, so numbering and the
+ * Earlier / Later links do not depend on the order the files happen to load in.
+ */
 export async function publicPosts(): Promise<Post[]> {
   const posts = await getCollection('posts', ({ data }) => data.visibility === 'public' && !data.draft);
-  return posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+  return posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf() || b.id.localeCompare(a.id, 'en'));
 }
 
 /** "Entry N" for a post: 1 is the oldest public entry. */
