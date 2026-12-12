@@ -2,7 +2,9 @@ node_modules/
 dist/
 .astro/
 .env
-.claude/
+# Local Claude settings stay private; shared agent skills are tracked.
+.claude/*
+!.claude/skills/
 # Working notes; kept out of the public repository.
 PLAN.md
 

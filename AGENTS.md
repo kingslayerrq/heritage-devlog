@@ -18,3 +18,7 @@ Before triaging issues, read [Triage labels](docs/agents/triage-labels.md).
 
 Use a single-context layout: root `GLOSSARY.md` and `docs/adr/`.
 Before exploring domain concepts or decisions, read [Domain docs](docs/agents/domain.md).
+
+### Devlog enrichment
+
+To write, draft or enrich a devlog entry from Perforce history and supplied material, use the [devlog-enrich skill](.claude/skills/devlog-enrich/SKILL.md).
