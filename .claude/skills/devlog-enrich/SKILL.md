@@ -29,7 +29,7 @@ Done when the ledger has a row for every published entry.
 
 No input is required; supplied material only narrows the search.
 
-1. Take the previous entry's end changelist (its `<hx-build changelist>`, else its ledger row, else its date).
+1. Take the previous entry's end changelist (its `<hx-build changelist>`, else its ledger row, else its date). For a living entry, take the last row of its update log.
 2. List what was submitted since: `p4 changes -s submitted -l <stream>/...@<start>,@now`, written to a scratchpad file and read from there.
 3. Note candidate end points: changelists tagged `[build]`, and the `_CL<N>` in a supplied build's filename.
 4. Group the changelists into candidate themes by ticket key and area (gameplay code, levels, UI, art, audio, setup, tooling).
@@ -73,6 +73,17 @@ Copy `templates/devlog-entry.md` to `src/content/posts/YYYY-MM-DD-short-topic.md
 - **Pending author knowledge.** Where the entry waits on notes (playtest findings), write only what is known and list the gap in the report.
 
 Done when every paragraph is spine or matches a line in the evidence notes.
+
+### Living entries
+
+A **living entry** covers a topic that keeps growing, such as the AI tools entry. An update edits that entry in place, at the same filename and URL, where a period entry would start a new file.
+
+- **Range.** Start after the changelist in the last row of its update log.
+- **Edit.** Add a row to the update log (date, what was added, changelist covered), change its "Last updated" date, then add or revise sections. Earlier rows stay as written.
+- **Ledger.** Update the entry's existing row.
+- **Publish.** Pushing the edit updates the entry's Discord card and adds a revision to its thread.
+
+Done when the update log's last row matches what the entry now says.
 
 ## 7. Verify
 
