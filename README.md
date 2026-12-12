@@ -55,6 +55,7 @@ public/media/2026-11-11-first-playtest/door-feedback.png optional body image
 - Use `YYYY-MM-DD-short-topic.md`, for example `2026-11-11-first-playtest.md`. Prefer a short, lowercase English topic.
 - The validator accepts letters and numbers separated by single hyphens. Spaces, underscores, repeated hyphens, and extra dots are invalid. Use lowercase `.md` as the extension. Existing Unicode filenames remain supported; do not rename published articles just to translate their paths.
 - For a new article, keep the filename date and metadata `date` consistent. Multiple articles on the same day need different topic names.
+- Articles that share a date are ordered by filename: A to Z runs from older to newer. That order decides the entry numbers and the Earlier / Later links, so pick a topic name that sorts after an entry your article follows on the same day.
 - **The complete filename determines the public URL.** This example becomes `https://kingslayerrq.github.io/heritage-devlog/posts/2026-11-11-first-playtest/`.
 - Keep the filename unchanged when editing an existing article, even if its title changes. Do not create a dated copy for an ordinary update.
 
